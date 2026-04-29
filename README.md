@@ -101,4 +101,4 @@ internship-tracker/
 
 ---
 
-Built with ❤️ — Pure Node.js, zero dependencies
+Built with ❤️ — Pure Node.js, zero dependencies.
